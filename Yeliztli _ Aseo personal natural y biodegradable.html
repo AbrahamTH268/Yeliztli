@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yeliztli | Aseo personal natural y biodegradable</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf8f3;--sf:#fff;--tx:#25301f;--mu:#5c6755;--br:#3f5a3c;--brd:#2d432d;--sg:#e8eee3;--ln:#e3ddd1;--kr:#c9ad86;--kt:#4a3a22;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14190f;--sf:#1d2418;--tx:#e9eee3;--mu:#aab5a1;--br:#9cc08f;--brd:#cfe3c6;--sg:#232c1d;--ln:#2f3a29}}
+:root[data-theme="dark"]{--bg:#14190f;--sf:#1d2418;--tx:#e9eee3;--mu:#aab5a1;--br:#9cc08f;--brd:#cfe3c6;--sg:#232c1d;--ln:#2f3a29}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);height:100%}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 Inter,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+h1,h2,h3,h4{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0 0 .5em;color:var(--brd)}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:700}h2{font-size:clamp(1.8rem,4vw,2.6rem)}h3{font-size:1.25rem}
+p{margin:0 0 1em}a{color:inherit}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:80px 0}.alt{background:var(--sg)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:var(--bg);border-bottom:1px solid var(--ln)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.logo{font:700 1.4rem Fraunces,serif;color:var(--brd);text-decoration:none}
+nav{display:flex;gap:20px;font-size:.92rem;overflow-x:auto}nav a{text-decoration:none;color:var(--mu);white-space:nowrap}nav a:hover{color:var(--br)}
+.btn{display:inline-block;background:var(--br);color:var(--bg);padding:12px 24px;border-radius:999px;text-decoration:none;font-weight:600;border:0;cursor:pointer;font:inherit;font-weight:600}
+.btn.o{background:none;color:var(--br);border:1px solid var(--br)}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--br);outline-offset:3px}
+.hero{padding:72px 0 56px}.hero .g{display:grid;gap:48px;grid-template-columns:1.1fr .9fr;align-items:center}
+.hero p.l{font-size:1.15rem;color:var(--mu);max-width:34em}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.shelf{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.bar{aspect-ratio:1/.8;border-radius:10px;position:relative;box-shadow:0 8px 18px rgba(0,0,0,.14)}
+.bar::after{content:attr(data-n);position:absolute;left:0;right:0;top:34%;bottom:34%;background:var(--kr);color:var(--kt);display:grid;place-items:center;font:600 .78rem Inter,sans-serif;letter-spacing:.08em}
+.bar:nth-child(even){transform:translateY(18px)}
+.two{display:grid;gap:40px;grid-template-columns:1fr 1fr}
+.cards{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.c{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:24px}
+.c h3{margin-bottom:.4em}.c p,.c li{color:var(--mu);font-size:.95rem}.c ul{padding-left:18px;margin:0}
+.lead{max-width:40em;color:var(--mu);font-size:1.05rem}
+.ods b{font:700 2.4rem Fraunces,serif;color:var(--br);display:block;line-height:1}
+.pc{display:flex;flex-direction:column}.pc .bar{margin-bottom:20px;aspect-ratio:1/.5}
+.pc h3{font-size:1.4rem}.pc details{margin-top:auto;border-top:1px solid var(--ln);padding-top:12px;font-size:.9rem;color:var(--mu)}
+summary{cursor:pointer;font-weight:600;color:var(--br)}
+.sizes{display:grid;gap:16px;grid-template-columns:repeat(3,1fr);margin-top:32px;text-align:center}
+.sizes b{font:700 1.6rem Fraunces,serif;color:var(--br);display:block}
+.steps{counter-reset:s;display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));padding:0;list-style:none}
+.steps li{counter-increment:s;border-left:3px solid var(--br);padding-left:18px}
+.steps li::before{content:"Paso " counter(s);font-weight:600;color:var(--br);display:block;font-size:.85rem}
+.tl{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.lay{display:grid;gap:12px}.lay div{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:16px 20px;display:grid;grid-template-columns:200px 1fr;gap:16px}
+.lay b{color:var(--brd)}.lay span{color:var(--mu);font-size:.93rem}
+.met b{font:700 1.7rem Fraunces,serif;color:var(--br);display:block;line-height:1.1}
+.calc{display:grid;gap:32px;grid-template-columns:1fr 1fr;align-items:center}
+input[type=range]{width:100%;accent-color:var(--br)}
+.out{display:grid;grid-template-columns:1fr 1fr;gap:12px}.out div{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:14px}
+.out b{font:700 1.3rem Fraunces,serif;display:block;color:var(--brd)}.out small{color:var(--mu)}
+.team .c{text-align:center}.av{width:64px;height:64px;border-radius:50%;background:var(--sg);color:var(--br);display:grid;place-items:center;margin:0 auto 12px;font:700 1.3rem Fraunces,serif}
+footer{background:var(--brd);color:var(--bg);padding:48px 0;font-size:.92rem}footer p{color:inherit;opacity:.85;margin:0 0 .6em}
+:root[data-theme="dark"] footer,:root:not([data-theme="light"]) footer{background:var(--sf);color:var(--tx)}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) footer{background:var(--brd);color:#fbf8f3}}
+@media(max-width:760px){.hero .g,.two,.calc{grid-template-columns:1fr}.lay div{grid-template-columns:1fr;gap:4px}section{padding:56px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="logo" href="#top">Yeliztli</a>
+<nav aria-label="Principal"><a href="#problema">Problema</a><a href="#impacto">ODS</a><a href="#productos">Productos</a><a href="#comunidad">Comunidades</a><a href="#sic">Sistema</a><a href="#piloto">Piloto</a><a href="#finanzas">Finanzas</a><a href="#equipo">Equipo</a></nav></div></header>
+
+<main id="top">
+<section class="hero"><div class="w g"><div>
+<h1>Cuida tu piel sin dejar plástico en el planeta</h1>
+<p class="l">Yeliztli fabrica jabones en barra 100% naturales y biodegradables, con empaque de papel kraft compostable. Compramos insumos directo a comunidades indígenas, sin intermediarios.</p>
+<div class="row"><a class="btn" href="#productos">Ver los cuatro jabones</a><a class="btn o" href="#problema">Por qué existimos</a></div></div>
+<div class="shelf" aria-hidden="true">
+<div class="bar" data-n="ROMERO" style="background:#cdbf9a"></div><div class="bar" data-n="CALÉNDULA" style="background:#f0d48a"></div>
+<div class="bar" data-n="AVENA Y MIEL" style="background:#ecdcbc"></div><div class="bar" data-n="CAFÉ" style="background:#5b4130"></div></div></div></section>
+
+<section id="problema" class="alt"><div class="w">
+<h2>Dos problemas que estaban conectados</h2>
+<p class="lead">El nombre viene del náhuatl y se relaciona con el ser, la existencia y la naturaleza. De ahí partimos para mirar lo que pasa alrededor de un jabón.</p>
+<div class="cards">
+<div class="c"><h3>Residuos que duran décadas</h3><p>Los envases de plástico de un solo uso (polietileno, polipropileno, PET) tardan décadas o siglos en degradarse y se fragmentan en microplásticos. Muchas fórmulas industriales además llevan sulfatos, parabenos y fragancias artificiales.</p></div>
+<div class="c"><h3>Comunidades sin canales justos</h3><p>Las comunidades indígenas conservan saberes sobre plantas como el romero o la caléndula, pero enfrentan marginación e intermediarios que se quedan con el margen de sus cosechas.</p></div>
+<div class="c"><h3>Lo ecológico sale caro</h3><p>Los productos naturales suelen costar tanto que jóvenes y adultos jóvenes no los adoptan. Por eso nuestros precios van de $25 a $80 MXN.</p></div></div>
+<h3 style="margin-top:48px">Nuestra respuesta</h3>
+<p class="lead">Una empresa rentable que también cuide el medio ambiente y a la sociedad. Queremos cambiar la forma en que se entiende el aseo personal: no como algo desechable, sino como parte de un consumo responsable.</p>
+</div></section>
+
+<section id="impacto"><div class="w">
+<h2>Los tres ODS que guían el proyecto</h2>
+<p class="lead">Ordenados por prioridad, así los trabajamos en el reporte técnico.</p>
+<div class="cards ods">
+<div class="c"><b>12</b><h3>Producción y consumo responsables</h3><p>Menos desperdicio en manufactura, fajillas de papel kraft compostable en lugar de envases plásticos y hábitos de compra más conscientes.</p></div>
+<div class="c"><b>15</b><h3>Vida de ecosistemas terrestres</h3><p>Sin surfactantes sintéticos, sulfatos, parabenos ni microplásticos que dañen suelos y mantos freáticos. Uso respetuoso de la flora local.</p></div>
+<div class="c"><b>3</b><h3>Salud y bienestar</h3><p>Fórmulas botánicas limpias para prevenir irritaciones, pensadas para personas de 15 a 50 años.</p></div></div>
+</div></section>
+
+<section id="productos" class="alt"><div class="w">
+<h2>Línea botánica</h2>
+<p class="lead">Las cuatro variedades usan base vegetal de jabón, aceite de oliva, aceite de coco, glicerina vegetal y vitamina E, y no llevan sulfatos ni parabenos.</p>
+<div class="cards" id="prods" style="margin-top:32px"></div>
+<div class="sizes c"><div><b>Mini · 50 g</b>$25 – $30 MXN</div><div><b>Estándar · 100 g</b>$45 – $60 MXN</div><div><b>Grande · 150 g</b>$65 – $80 MXN</div></div>
+<p style="margin-top:20px;color:var(--mu);font-size:.9rem">Todavía estamos en fase piloto: aún no hay tienda en línea. Los precios son los rangos de nuestro modelo de costos.</p>
+</div></section>
+
+<section id="comunidad"><div class="w">
+<h2>No donamos: construimos una economía circular</h2>
+<p class="lead">Un donativo resuelve el problema solo en parte. Por eso trabajamos con las comunidades indígenas como socias, en tres pasos.</p>
+<ol class="steps">
+<li><h3>Compra directa</h3><p>Adquirimos insumos naturales cultivados en comunidades locales, sin intermediarios y a precios acordados en conjunto.</p></li>
+<li><h3>Empleo y comisión</h3><p>Generamos empleos pagados en producción y las integramos como distribuidoras con comisión.</p></li>
+<li><h3>Reinversión</h3><p>Reinvertimos parte de las ganancias en proyectos que la propia comunidad elige para crecer juntos.</p></li></ol>
+<div class="cards met" style="margin-top:32px">
+<div class="c"><b>50–70%</b><p>meta inicial de insumos comprados directo a comunidades</p></div>
+<div class="c"><b>10–15%</b><p>meta de utilidad neta reinvertida en proyectos comunitarios</p></div></div>
+</div></section>
+
+<section id="sic" class="alt"><div class="w">
+<h2>Sistema de Inteligencia Colectiva</h2>
+<p class="lead">Cada barra lleva un código QR en la fajilla de papel kraft. Quien la usa escanea, evalúa el jabón y ve el origen de los ingredientes. Con esas respuestas mejoramos fórmulas y costos. Las encuestas no piden datos personales sensibles.</p>
+<div class="lay">
+<div><b>Captura y producto</b><span>Barra biodegradable (50, 100 o 150 g), empaque kraft, QR único por lote y variedad, formularios de evaluación.</span></div>
+<div><b>Repositorio y datos</b><span>Base de respuestas, hojas de cálculo de costos y márgenes, y repositorio compartido con control de versiones de fórmulas.</span></div>
+<div><b>Análisis e IA</b><span>Estadística de satisfacción, clasificación temática de comentarios con IA y cálculo de plástico evitado.</span></div>
+<div><b>Decisión y venta</b><span>Tablero para el equipo y mentores, portal de comercio electrónico y reportes de impacto transparentes.</span></div></div>
+</div></section>
+
+<section id="piloto"><div class="w">
+<h2>Piloto de cuatro semanas</h2>
+<p class="lead">El proyecto está en TRL 4 (prototipos validados en entorno controlado) y avanza hacia TRL 5, la validación con usuarios reales.</p>
+<div class="tl">
+<div class="c"><h3>Semana 1</h3><p>Línea base: criterios ODS, calibración de fórmulas y diseño de la encuesta con QR.</p></div>
+<div class="c"><h3>Semana 2</h3><p>Diagnóstico inicial y sesión de co-creación para ajustar aromas, texturas y gramajes.</p></div>
+<div class="c"><h3>Semana 3</h3><p>Producción artesanal de las cuatro variedades y uso durante 7 días por un grupo focal de 15 a 50 años.</p></div>
+<div class="c"><h3>Semana 4</h3><p>Captura por QR, análisis y ajuste de glicerina, aceites y costos.</p></div></div>
+<h3 style="margin-top:40px">Metas que vamos a medir</h3>
+<div class="cards met">
+<div class="c"><b>25–40 g</b><p>de plástico evitado por unidad frente a una botella de jabón líquido</p></div>
+<div class="c"><b>&lt; 90 días</b><p>para que el empaque se composte</p></div>
+<div class="c"><b>≥ 4.5 / 5</b><p>satisfacción dermatológica</p></div>
+<div class="c"><b>≥ 75%</b><p>intención de recompra</p></div>
+<div class="c"><b>≥ 60%</b><p>de usuarios piloto que escanean el QR y responden</p></div>
+<div class="c"><b>&lt; 3%</b><p>de merma de materia prima al cortar y moldear</p></div></div>
+<p style="margin-top:16px;color:var(--mu);font-size:.9rem">Son metas de diseño. Los datos de campo del grupo focal siguen en recolección.</p>
+</div></section>
+
+<section id="finanzas" class="alt"><div class="w calc">
+<div><h2>Punto de equilibrio</h2>
+<p class="lead">Estimación para un lote de 1,000 piezas a $60 MXN, con costo fijo de $19,800 y costo variable de $22.73 por pieza. Mueve el control para ver cuándo cubrimos los costos.</p>
+<label for="n"><b id="nv">531</b> piezas vendidas</label>
+<input id="n" type="range" min="0" max="1000" value="531" step="1"></div>
+<div class="out"><div><small>Ingreso</small><b id="ri">$0</b></div><div><small>Costos totales</small><b id="rc">$0</b></div>
+<div style="grid-column:1/-1"><small>Resultado</small><b id="ru">$0</b><small id="rm"></small></div></div>
+</div></section>
+
+<section id="equipo"><div class="w team">
+<h2>Equipo 5, Centro Universitario de Guadalajara</h2>
+<p class="lead">Proyecto integrador de la Universidad de Guadalajara (CUGDL), con mentoría en innovación tecnológica, pensamiento crítico e inteligencia colectiva.</p>
+<div class="cards" id="eq" style="margin-top:32px"></div>
+</div></section>
+</main>
+
+<footer><div class="w"><p><b style="font-family:Fraunces,serif;font-size:1.3rem">Yeliztli</b></p>
+<p>La verdadera limpieza no consiste únicamente en cuidar nuestro cuerpo; también significa dejar un mundo más limpio y justo para quienes vienen después.</p>
+<p>Proyecto universitario en fase piloto. Las cifras de costos y de impacto son estimaciones y metas de diseño.</p></div></footer>
+
+<script>
+const P=[["ROMERO","Jabón de romero","#cdbf9a","Limpieza de la piel, aroma herbal y sensación fresca después del baño. La glicerina evita que se sienta reseco.","Extracto e infusión de Rosmarinus officinalis, romero seco triturado de decoración, fragancia de romero opcional."],
+["CALÉNDULA","Jabón de caléndula","#f0d48a","Enfoque cosmético tradicional para el cuidado delicado de la piel.","Extracto de Calendula officinalis, pétalos secos (sobre todo decorativos), fragancia floral suave opcional."],
+["AVENA Y MIEL","Jabón de avena y miel","#ecdcbc","Limpieza suave, sensación cremosa y de suavidad, con una textura ligeramente distinta por la avena.","Avena finamente molida, extracto de avena, miel, fragancia suave de avena y miel opcional."],
+["CAFÉ","Jabón de café","#5b4130","Exfoliación física profunda, sin aspereza, gracias a las partículas finas de café.","Café molido muy fino, extracto de café, fragancia de café opcional."]];
+document.getElementById("prods").innerHTML=P.map(p=>`<article class="c pc"><div class="bar" data-n="${p[0]}" style="background:${p[2]}"></div><h3>${p[1]}</h3><p>${p[3]}</p><details><summary>Ingredientes</summary><p style="margin-top:8px">Base vegetal de jabón, aceite de oliva, aceite de coco, glicerina vegetal, vitamina E. ${p[4]}</p></details></article>`).join("");
+const T=[["Tornero Hurtado Ángel Abraham","Gestión de datos y redacción"],["Luna Hermosillo Néstor Saúl","Apoyo creativo"],["Martínez Silva Mario Ángel","Ideas, coordinación y apoyo"],["Servín Saucedo Andrea Lizbeth","Apoyo en análisis financiero"],["López Flores Tadeo Sebastián","Organización e investigación"]];
+document.getElementById("eq").innerHTML=T.map(t=>`<div class="c"><div class="av">${t[0][0]}</div><h3>${t[0]}</h3><p>${t[1]}</p></div>`).join("");
+const n=document.getElementById("n"),$=i=>document.getElementById(i),m=v=>"$"+Math.round(v).toLocaleString("es-MX");
+function calc(){const q=+n.value,i=q*60,c=19800+22.73*q,u=i-c;$("nv").textContent=q;$("ri").textContent=m(i);$("rc").textContent=m(c);
+$("ru").textContent=(u<0?"Pérdida de ":"Utilidad de ")+m(Math.abs(u));$("rm").textContent=q<532?"Faltan "+(532-q)+" piezas para el equilibrio (≈531.3).":"Ya superamos el punto de equilibrio.";}
+n.addEventListener("input",calc);calc();
+</script>
+</body>
+</html>
